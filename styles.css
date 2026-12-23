@@ -1,0 +1,25 @@
+:root{--n:#14213d;--a:#fca311;--bg:#fbfbfc;--s:#eef0f4;--m:#596075}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--n);font:16px/1.6 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1;margin:0 0 .6em}
+h1{font-size:clamp(2.6rem,6vw,5rem)}h2{font-size:clamp(1.8rem,3.5vw,2.8rem)}
+img{max-width:100%}a{color:inherit}
+nav{position:sticky;top:0;z-index:2;background:#fff;display:flex;gap:24px;align-items:center;padding:12px 5%;overflow-x:auto;white-space:nowrap;border-bottom:1px solid var(--s)}
+nav a{text-decoration:none}.brand{display:flex;gap:8px;align-items:center;font-weight:700;margin-right:auto}
+header{display:grid;grid-template-columns:1fr 1.3fr;gap:4%;align-items:center;padding:4% 5%}
+header img{width:100%;height:min(70vh,620px);object-fit:cover;background:var(--s)}
+section,footer{padding:72px max(5%,calc(50% - 600px))}.alt{background:var(--s)}footer{background:var(--n);color:#fff}
+button,.btn{font:600 .95rem Manrope,sans-serif;background:var(--n);color:#fff;border:1px solid var(--n);padding:11px 18px;margin:4px 4px 4px 0;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.btn:hover,[aria-pressed=true]{background:var(--a);border-color:var(--a);color:var(--n)}
+input,select,textarea{font:inherit;padding:11px;border:1px solid #b9bfce;background:#fff;color:var(--n);width:100%;max-width:440px;margin:6px 0}
+form input,form select,form textarea,label{display:block}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:32px 24px;margin-top:24px}
+.ph{width:100%;aspect-ratio:4/5;object-fit:cover;background:#dde1e9}
+#mat{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;margin:16px 0}
+#mat figure{margin:0}#mat img{width:100%;aspect-ratio:1;object-fit:cover}
+.m{color:var(--m);font-size:.85rem}
+dialog{border:0;padding:24px;width:min(420px,92vw)}dialog::backdrop{background:#14213dbb}
+details{border-bottom:1px solid #c8cdda;padding:12px 0}
+@media(max-width:760px){header{grid-template-columns:1fr}header img{height:320px}section,footer{padding-top:48px;padding-bottom:48px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
